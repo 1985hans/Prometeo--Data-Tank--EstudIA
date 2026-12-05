@@ -1,4 +1,4 @@
-# 🦈 [Nombre de nuestra startup] · Data Tank Medellín
+# 🦈 [PROMETEO] · Data Tank Medellín
 
 > ✏️ **Instrucciones:** este README es la cara de su proyecto. Reemplacen todo lo que está entre [corchetes]. Para editar: clic en el lápiz ✏️ arriba a la derecha › escriban › **Commit changes**. Borren este recuadro cuando terminen.
 
