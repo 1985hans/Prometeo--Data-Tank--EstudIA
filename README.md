@@ -3,7 +3,7 @@
 > ✏️ **Instrucciones:** este README es la cara de su proyecto. Reemplacen todo lo que está entre [corchetes]. Para editar: clic en el lápiz ✏️ arriba a la derecha › escriban › **Commit changes**. Borren este recuadro cuando terminen.
 
 **Encargo:** [Metro]
-**Equipo:** [@Anderaguilar (Capitán del repo) · @Anderaguilar (Domador de la IA) · @ (Analista) · @AlejandroMO14 (Anfitrión)]
+**Equipo:** [@Anderaguilar (Capitán del repo) · @Anderaguilar (Domador de la IA) · @Potes29 (Analista) · @AlejandroMO14 (Anfitrión)]
 **Taller:** Data Tank · EstudIA · Universidad EAFIT · 5 de diciembre de 2026
 
 ## ❓ La pregunta
