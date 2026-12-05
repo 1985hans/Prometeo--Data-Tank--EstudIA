@@ -8,7 +8,9 @@
 
 ## ❓ La pregunta
 [¿Qué queríamos responder? Una sola pregunta, clara.]
-
+1.¿Cómo cayó la demanda por la pandemia y cuánto se había recuperado a noviembre de 2020? El total mensual bajó de unos 23,4 millones en febrero de 2020 a unos 3,6 millones en abril, y volvió a unos 13,1 millones en noviembre. Faltaría ver si la caída fue igual en todos los modos.
+2.¿Qué líneas o modos crecieron más entre 2011 y 2019? Se puede comparar el crecimiento de la Línea A y la B frente a los Metrocables, Metroplús y el Tranvía, que llegaron después.
+3.¿Hay estacionalidad? Es decir, si ciertos meses (por ejemplo diciembre o enero) tienen sistemáticamente menos pasajeros, y si el patrón cambia según el tipo de línea.
 ## 💡 El hallazgo
 [La respuesta en una frase con su número. Ejemplo: "Un atropello tiene 7 veces más probabilidad de terminar con muertos que un choque."]
 
