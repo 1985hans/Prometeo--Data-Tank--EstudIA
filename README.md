@@ -99,6 +99,9 @@ En abril de 2020 la demanda cayó alrededor de 85 % en todos los modos. Para nov
 
 En resumen, la columna vertebral del sistema ya estaba estancada antes de 2020, y la red alimentadora es la que más crece y la que mejor resistió. Por eso el modelo de tendencia de la Línea A probablemente exagera lo que "debería" haber pasado en 2020.
 
+![Hallazgo general Metro](modelo/Hallazgo_general_Metro.png)
+
+
 ## 🤖 El modelo
 - **Ruta:** 🌱 Semilla (Sheets)
 - **Qué predice:** Cuántos pasajeros *debería* haber tenido la Línea A del Metro en 2020 si no hubiera llegado la pandemia (≈ 183,8 millones). Al restarle el total real (87,5 millones) se obtienen los pasajeros perdidos: ≈ 96,3 millones (−52 %).
